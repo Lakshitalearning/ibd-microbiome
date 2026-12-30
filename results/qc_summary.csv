@@ -1,0 +1,4 @@
+status,count
+PASS,1610
+FAIL: fewer than 10 species,17
+FAIL: duplicate profile,11
